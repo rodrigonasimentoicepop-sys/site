@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prefeitura Municipal de Canudos - BA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background: #f9f9f9;
+        }
+
+        header {
+            background: #007B5E;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+            nav a:hover {
+                text-decoration: underline;
+            }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1526406915890-2bfc1a8f76c4?auto=format&fit=crop&w=1950&q=80') no-repeat center/cover;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+            font-size: 2rem;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #007B5E;
+            margin-bottom: 15px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+            .card:hover {
+                transform: translateY(-5px);
+            }
+
+            .card img {
+                width: 100%;
+                border-radius: 6px;
+            }
+
+        footer {
+            background: #007B5E;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #FFCB05;
+            color: #333;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+            .btn:hover {
+                background: #ffc107cc;
+            }
+
+        @media(max-width:768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Prefeitura Municipal de Canudos - BA</h1>
+        <nav>
+            <ul>
+                <li><a href="#noticias">Notícias</a></li>
+                <li><a href="#transparencia">Transparência</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        Bem-vindo ao portal da Prefeitura Municipal de Canudos - BA
+    </div>
+
+    <div class="container">
+
+        <!-- Notícias -->
+        <section id="noticias">
+            <h2>Últimas Notícias</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="https://canudos.ba.gov.br/wp-content/uploads/2025/08/campanha-vacinacao.jpg" alt="Campanha de Vacinação">
+                    <h3>Campanha de Vacinação</h3>
+                    <p>A Prefeitura inicia campanha de vacinação contra a gripe em todas as unidades de saúde.</p>
+                    <a class="btn" href="https://canudos.ba.gov.br/noticias/campanha-de-vacinacao" target="_blank">Leia mais</a>
+                </div>
+                <div class="card">
+                    <img src="https://canudos.ba.gov.br/wp-content/uploads/2025/08/abertura-projeto-triade.jpg" alt="Projeto Tríade do Saber">
+                    <h3>Abertura do Projeto Tríade do Saber</h3>
+                    <p>Projeto educacional foi inaugurado para beneficiar estudantes do município.</p>
+                    <a class="btn" href="https://canudos.ba.gov.br/noticias/projeto-triade-do-saber" target="_blank">Leia mais</a>
+                </div>
+                <div class="card">
+                    <img src="https://canudos.ba.gov.br/wp-content/uploads/2025/07/conferencia-mulheres.jpg" alt="Conferência Municipal de Mulheres">
+                    <h3>1ª Conferência Municipal de Políticas para Mulheres</h3>
+                    <p>Evento reuniu autoridades e sociedade civil para discutir políticas públicas.</p>
+                    <a class="btn" href="https://canudos.ba.gov.br/noticias/conferencia-mulheres" target="_blank">Leia mais</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transparência -->
+        <section id="transparencia">
+            <h2>Portal da Transparência</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Receitas e Despesas</h3>
+                    <p>Consulte informações sobre receitas e despesas municipais em tempo real.</p>
+                    <a class="btn" href="https://canudos.ba.gov.br/transparencia/receitas-despesas" target="_blank">Acessar</a>
+                </div>
+                <div class="card">
+                    <h3>Licitações e Contratos</h3>
+                    <p>Confira os processos de licitação e contratos firmados pela prefeitura.</p>
+                    <a class="btn" href="https://canudos.ba.gov.br/transparencia/licitacoes-contratos" target="_blank">Acessar</a>
+                </div>
+                <div class="card">
+                    <h3>Folha de Pagamento</h3>
+                    <p>Transparência sobre os salários e benefícios dos servidores públicos.</p>
+                    <a class="btn" href="https://canudos.ba.gov.br/transparencia/folha-pagamento" target="_blank">Acessar</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Serviços -->
+        <section id="servicos">
+            <h2>Serviços ao Cidadão</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>IPTU</h3>
+                    <p>Emissão de guias e segunda via do IPTU.</p>
+                    <a class="btn" href="https://canudos.ba.gov.br/servicos/iptu" target="_blank">Emitir</a>
+                </div>
+                <div class="card">
+                    <h3>Certidões</h3>
+                    <p>Solicite certidões e documentos oficiais da prefeitura.</p>
+                    <a class="btn" href="https://canudos.ba.gov.br/servicos/certidoes" target="_blank">Solicitar</a>
+                </div>
+                <div class="card">
+                    <h3>Atendimento Online</h3>
+                    <p>Agende serviços presenciais ou receba atendimento remoto.</p>
+                    <a class="btn" href="https://canudos.ba.gov.br/servicos/atendimento-online" target="_blank">Agendar</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato">
+            <h2>Fale Conosco</h2>
+            <p>Email: contato@canudos.ba.gov.br | Telefone: (75) 3494-2165</p>
+            <p>Endereço: Praça da Matriz, s/n - Centro, Canudos - BA</p>
+            <p>Horário: Segunda a Sexta, 07:00 às 11:00 e 12:00 às 16:00</p>
+        </section>
+
+    </div>
+
+    <footer>
+        &copy; 2025 Prefeitura Municipal de Canudos - BA - Todos os direitos reservados
+    </footer>
+
+</body>
+</html>
